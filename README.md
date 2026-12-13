@@ -185,6 +185,21 @@ The challenge follows a multi-stage investigation:
 This machine is intentionally vulnerable and is designed for educational use in an isolated virtual lab.
 
 **Do not expose the target machine to the public internet or an untrusted network.**
+
+## Key Features
+
+- **Story-driven challenge:** A fictional corporate security incident with interconnected clues.
+- **Network enumeration:** Discover exposed services and investigate their purpose.
+- **FTP investigation:** Explore anonymous FTP access and recovered incident files.
+- **Web investigation:** Navigate a multi-stage website investigation.
+- **Digital evidence:** Analyse image and audio files to uncover hidden information.
+- **Initial access:** Investigate the upload functionality and obtain an initial shell.
+- **SSH access:** Progress from web-server access to a dedicated Linux user.
+- **Privilege escalation:** Investigate Linux privilege escalation techniques to reach root.
+
+## Project Goals
+
+This project was developed to practise Linux system administration, penetration testing, digital forensics, and vulnerable machine development in a controlled lab environment.
 ## Screenshots
 
 The repository includes screenshots documenting the development and investigation stages of HUDSON TECHNOLOGIES – BLACKOUT.
