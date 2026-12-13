@@ -1,8 +1,8 @@
-02 – Project Storyline
+# 02 – Project Storyline
 
-HUDSON TECHNOLOGIES – BLACKOUT
+# HUDSON TECHNOLOGIES – BLACKOUT
 
-1. Background
+## 1. Background
 
 In October 2015, Hudson Technologies experienced a serious security incident.
 
@@ -18,9 +18,9 @@ The incident was officially named **BLACKOUT**.
 
 Years later, an attacker discovers the company's abandoned server and begins investigating the incident.
 
-2. The Investigation Begins
+## 2. The Investigation Begins
 
-Stage 1 – Anonymous FTP
+### Stage 1 – Anonymous FTP
 
 The attacker discovers an FTP service running on the target machine.
 
@@ -33,7 +33,7 @@ After connecting, the attacker discovers two text files:
 
 These documents provide background information about Hudson Technologies and the unresolved security incident.
 
-Stage 2 – Corporate Website
+### Stage 2 – Corporate Website
 
 During further investigation, the attacker discovers the company's corporate website.
 
@@ -41,7 +41,7 @@ Initially, the website appears to be a normal corporate portal. However, it cont
 
 The attacker investigates the website to uncover the company's archived records.
 
-Stage 3 – Archive Investigation
+### Stage 3 – Archive Investigation
 
 The investigation leads to encoded information associated with the incident.
 
@@ -49,11 +49,11 @@ The attacker discovers two Base64-encoded fragments.
 
 After decoding the fragments and combining the resulting hexadecimal values, the attacker obtains the keyword:
 
-SHADOW**
+**SHADOW**
 
 This keyword provides access to the next stage of the investigation.
 
-Stage 4 – Digital Evidence
+### Stage 4 – Digital Evidence
 
 Inside the evidence archive, the attacker discovers two files:
 
@@ -68,7 +68,7 @@ The audio recording contains a hidden password required for the next stage.
 
 This challenge introduces digital forensics and steganography concepts.
 
-Stage 5 – Internal Dispatch
+### Stage 5 – Internal Dispatch
 
 Using the information recovered from the digital evidence, the attacker locates the internal dispatch page.
 
@@ -112,7 +112,7 @@ The investigation is complete.
 
 The attacker has successfully progressed from anonymous FTP access to full administrative access on the Hudson Technologies server.
 
-3. Complete Investigation Sequence
+## 3. Complete Investigation Sequence
 
 | Stage | Challenge | Result |
 |---|---|---|
@@ -126,7 +126,7 @@ The attacker has successfully progressed from anonymous FTP access to full admin
 | 08 | Kernel privilege escalation | Root access |
 | 09 | Final objective | root.txt |
 
-4. Storyline Objective
+## 4. Storyline Objective
 
 The main objective of the BLACKOUT storyline is to provide an interconnected cybersecurity investigation experience.
 
@@ -134,7 +134,7 @@ Each stage introduces a different security concept and requires the participant 
 
 Rather than presenting unrelated vulnerabilities, the challenge connects network enumeration, web application security, digital forensics and Linux privilege escalation through a single fictional corporate incident.
 
-5. Conclusion
+## 5. Conclusion
 
 HUDSON TECHNOLOGIES – BLACKOUT transforms a traditional Linux exploitation challenge into a story-driven CTF experience.
 
