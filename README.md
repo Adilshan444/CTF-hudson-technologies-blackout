@@ -1,31 +1,40 @@
 # HUDSON TECHNOLOGIES – BLACKOUT
 
-### Story-Based Linux Vulnerable Machine | Capture The Flag (CTF) Project
+### Story-Driven Linux Vulnerable Machine | Capture The Flag (CTF)
+
+A custom Linux CTF machine built around a fictional corporate security incident, combining network enumeration, web application investigation, digital forensics, initial access and Linux privilege escalation.
+
+---
 
 ## Project Overview
 
 **HUDSON TECHNOLOGIES – BLACKOUT** is a story-driven Linux Capture The Flag (CTF) machine designed to simulate a fictional corporate security incident.
 
-The challenge takes participants through multiple stages of a penetration testing investigation, starting with network enumeration and progressing through service discovery, web application investigation, digital evidence analysis, initial access and Linux privilege escalation.
+Participants investigate an abandoned corporate server and follow a sequence of interconnected clues to uncover what happened inside Hudson Technologies.
 
-### Project Details
+The challenge begins with network enumeration and progresses through FTP investigation, web application analysis, digital evidence examination, initial access, SSH access and Linux privilege escalation.
 
-- **Project Type:** Custom Linux CTF Machine
-- **Difficulty:** Hard
-- **Target OS:** Ubuntu 14.10 (32-bit)
-- **Attacker OS:** Kali Linux
-- **Virtualization:** Oracle VirtualBox
-- **Primary Focus:** Linux Penetration Testing
+## Project Details
 
-### Learning Objectives
+| Category | Details |
+|---|---|
+| Project Type | Custom Linux CTF Machine |
+| Difficulty | Hard |
+| Target OS | Ubuntu 14.10 (32-bit) |
+| Attacker OS | Kali Linux |
+| Virtualization | Oracle VirtualBox |
+| Primary Focus | Linux Penetration Testing |
+| Project Theme | Corporate Security Incident Investigation |
 
-- Network and service enumeration
-- FTP anonymous access investigation
-- Web application analysis
-- Digital forensics and steganography
-- Initial access and shell handling
-- SSH access investigation
-- Linux privilege escalation
+## Storyline
+
+In October 2015, Hudson Technologies experienced a major security incident. Several internal systems became unavailable, company records went missing, and system administrator Daniel Morgan disappeared.
+
+The incident was named **BLACKOUT**.
+
+Years later, an investigator discovers the abandoned corporate server and begins examining its services, website and recovered digital evidence.
+
+Each discovery reveals another part of the incident. The investigation gradually leads towards the internal systems and the final objective: gaining root access to the machine.
 
 ## Challenge Architecture
 
@@ -62,37 +71,22 @@ Linux Privilege Escalation
 Root Access
 ```
 
-Each stage contains clues that guide participants towards the next stage of the investigation.
-## Technologies & Tools
+Each stage contains clues that guide participants towards the next stage.
 
-| Technology | Purpose |
-|---|---|
-| Ubuntu 14.10 | Target operating system |
-| Kali Linux | Attacker environment |
-| Oracle VirtualBox | Virtual lab environment |
-| Nmap | Network and service enumeration |
-| FTP | Anonymous access investigation |
-| Apache | Web server |
-| PHP | Web application |
-| Audacity | Audio evidence analysis |
-| Linux utilities | Digital investigation and system analysis |
+## Attack Path
 
-### Technical Areas
+1. **Network Enumeration** – Discover the target and identify available services.
+2. **Anonymous FTP** – Investigate the FTP service and retrieve available text files.
+3. **Website Investigation** – Explore the fictional corporate website and follow its clues.
+4. **Archive Analysis** – Investigate encoded information using Base64 and hexadecimal decoding.
+5. **Digital Forensics** – Analyse image and audio evidence to discover hidden information.
+6. **Internal Dispatch** – Access the internal dispatch page and investigate its upload functionality.
+7. **Initial Access** – Obtain an initial shell as `www-data`.
+8. **SSH Access** – Progress to an interactive session as the `blackout` user.
+9. **Privilege Escalation** – Investigate the intended Linux kernel privilege-escalation challenge.
+10. **Root Access** – Complete the final objective and retrieve the root flag.
 
-- Network reconnaissance
-- Linux administration
-- Web application security
-- Digital forensics
-- Reverse shell analysis
-- SSH access
-- Linux privilege escalation
-## Storyline
-
-In October 2015, Hudson Technologies experienced a major security incident. Several internal systems became unavailable, company records went missing, and system administrator Daniel Morgan disappeared.
-
-The incident was named **BLACKOUT**.
-
-Years later, an attacker discovers the abandoned server and begins investigating the incident. Each stage reveals another part of the company's hidden records.
+*Note: The complete attack path is subject to final end-to-end validation.*
 
 ## Lab Environment
 
@@ -106,70 +100,103 @@ Years later, an attacker discovers the abandoned server and begins investigating
 | FTP Service | vsftpd 3.0.2 |
 | SSH Service | OpenSSH 6.6.1p1 |
 | Virtualization | Oracle VirtualBox |
+| Kernel | 3.16.0-23-generic |
 
 *Service versions are the versions recorded during project development. Installed package builds and security patch status should be verified separately.*
 
-## Attack Path
+## Technologies & Tools
 
-The challenge follows a multi-stage investigation:
-
-1. **Network Enumeration** – Discover the target and available services.
-2. **Anonymous FTP** – Access the FTP service and investigate the available text files.
-3. **Website Investigation** – Explore the fictional corporate website.
-4. **Archive Investigation** – Decode Base64 and hexadecimal information.
-5. **Digital Forensics** – Investigate image and audio evidence.
-6. **Internal Dispatch** – Access the password-protected internal page and examine its upload functionality.
-7. **Initial Access** – Establish a PHP reverse-shell connection as `www-data`.
-8. **SSH Access** – Obtain an interactive session as the `blackout` user.
-9. **Privilege Escalation** – Investigate and complete the intended Linux kernel privilege-escalation challenge.
-10. **Root Access** – Retrieve the final root flag.
+| Technology / Tool | Purpose |
+|---|---|
+| Ubuntu Linux | Target operating system |
+| Kali Linux | Penetration testing environment |
+| Oracle VirtualBox | Virtual lab environment |
+| Nmap | Network and service enumeration |
+| vsftpd | FTP service |
+| Apache | Web server |
+| PHP | Web application development |
+| Netcat | Shell connection handling |
+| Audacity | Audio evidence analysis |
+| Linux utilities | System investigation and administration |
 
 ## Key Features
 
 - Custom fictional corporate investigation storyline.
-- Anonymous FTP configuration.
+- Multiple interconnected challenge stages.
+- Anonymous FTP access investigation.
 - Custom PHP-based corporate website.
 - Hidden and encoded investigation information.
 - Base64 and hexadecimal decoding challenges.
-- Image and audio steganography.
+- Image and audio evidence investigation.
 - Password-protected internal dispatch page.
 - File-upload security challenge.
-- Reverse-shell initial access.
+- Initial shell access as `www-data`.
 - SSH-based Linux user access.
-- Kernel privilege-escalation challenge.
+- Intended kernel privilege-escalation challenge.
 
-## Tools and Technologies
+## Learning Objectives
 
-- Kali Linux
-- Ubuntu Linux
-- Oracle VirtualBox
-- Nmap
-- Apache
-- PHP
-- vsftpd
-- OpenSSH
-- Netcat
-- Audacity
-- Linux command-line utilities
+This project provides practical experience in:
+
+- Network reconnaissance and service enumeration.
+- Linux system administration and permissions.
+- FTP and SSH service investigation.
+- Web application security testing.
+- Encoding and decoding techniques.
+- Digital forensics and steganography.
+- File-upload security concepts.
+- Reverse-shell concepts and shell handling.
+- Linux privilege escalation.
+- Designing and documenting a custom CTF environment.
 
 ## Repository Structure
 
-| Directory | Purpose |
-|---|---|
-| `screenshots/` | Practical evidence and screenshots |
-| `documentation/` | Project story and technical documentation |
-| `ftp/` | FTP configuration notes and sample documents |
-| `web/` | Sanitized website source and asset documentation |
-| `evidence/` | Digital evidence descriptions |
-| `setup/` | Virtual machine setup and configuration |
+```text
+CTF-hudson-technologies-blackout/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── documentation/
+│   ├── 01-project-overview.md
+│   ├── 02-storyline.md
+│   ├── 03-attack-path.md
+│   ├── 04-lab-setup.md
+│   ├── 05-service-configuration.md
+│   ├── 06-web-application.md
+│   ├── 07-digital-forensics.md
+│   ├── 08-linux-privilege-escalation.md
+│   └── 09-lessons-learned.md
+│
+├── screenshots/
+│   ├── 01-network-enumeration/
+│   ├── 02-ftp/
+│   ├── 03-website/
+│   ├── 04-archive/
+│   ├── 05-digital-evidence/
+│   ├── 06-internal-dispatch/
+│   ├── 07-reverse-shell/
+│   ├── 08-ssh/
+│   └── 09-privilege-escalation/
+│
+├── ftp/
+│
+├── web/
+│   └── assets/
+│
+├── evidence/
+│
+└── setup/
+```
 
 ## Installation & Setup
 
 ### Requirements
 
-- Oracle VirtualBox
-- HUDSON TECHNOLOGIES – BLACKOUT virtual machine
-- Kali Linux or another penetration testing environment
+- Oracle VirtualBox.
+- HUDSON TECHNOLOGIES – BLACKOUT virtual machine.
+- Kali Linux or another penetration testing environment.
 
 ### Lab Setup
 
@@ -180,31 +207,11 @@ The challenge follows a multi-stage investigation:
 5. Identify the target IP address from the attacker environment.
 6. Begin the CTF investigation.
 
-### Important Safety Notice
+Refer to the `setup/` directory for additional configuration documentation.
 
-This machine is intentionally vulnerable and is designed for educational use in an isolated virtual lab.
-
-**Do not expose the target machine to the public internet or an untrusted network.**
-
-## Key Features
-
-- **Story-driven challenge:** A fictional corporate security incident with interconnected clues.
-- **Network enumeration:** Discover exposed services and investigate their purpose.
-- **FTP investigation:** Explore anonymous FTP access and recovered incident files.
-- **Web investigation:** Navigate a multi-stage website investigation.
-- **Digital evidence:** Analyse image and audio files to uncover hidden information.
-- **Initial access:** Investigate the upload functionality and obtain an initial shell.
-- **SSH access:** Progress from web-server access to a dedicated Linux user.
-- **Privilege escalation:** Investigate Linux privilege escalation techniques to reach root.
-
-## Project Goals
-
-This project was developed to practise Linux system administration, penetration testing, digital forensics, and vulnerable machine development in a controlled lab environment.
 ## Screenshots
 
-The repository includes screenshots documenting the development and investigation stages of HUDSON TECHNOLOGIES – BLACKOUT.
-
-Screenshots are organised into the following categories:
+Screenshots document the practical stages of the challenge and its development.
 
 | Folder | Description |
 |---|---|
@@ -212,46 +219,39 @@ Screenshots are organised into the following categories:
 | `02-ftp` | Anonymous FTP investigation |
 | `03-website` | Corporate website investigation |
 | `04-archive` | Encoded clue investigation |
-| `05-digital-evidence` | Image and audio forensics |
+| `05-digital-evidence` | Image and audio investigation |
 | `06-internal-dispatch` | Internal dispatch investigation |
 | `07-reverse-shell` | Initial shell access |
 | `08-ssh` | SSH user access |
 | `09-privilege-escalation` | Linux privilege escalation |
 
-See the [screenshots directory](screenshots/) for the available visual documentation.
+See the [screenshots directory](screenshots/) for visual documentation.
 
-## Learning Outcomes
+## Project Status
 
-Through this project, I gained practical experience in:
+| Component | Status |
+|---|---|
+| CTF storyline and challenge design | Developed |
+| Target environment | Developed |
+| Project documentation | Prepared |
+| Screenshot organisation | Completed |
+| End-to-end testing | Pending |
+| Final challenge validation | Pending |
 
-- Linux system administration and permissions.
-- Network and service enumeration.
-- FTP and SSH configuration.
-- Web application security testing.
-- Encoding and decoding techniques.
-- Digital forensics and steganography.
-- Reverse-shell concepts.
-- Linux privilege escalation.
-- Building and documenting a custom CTF environment.
+The machine will be considered competition-ready after the complete challenge path has been successfully tested from a clean virtual machine snapshot.
 
 ## Disclaimer
 
-This project is developed strictly for educational purposes and authorized cybersecurity training.
+This project is developed for educational purposes and authorised cybersecurity training.
 
-The target machine contains intentionally vulnerable services and should only be deployed in an isolated virtual lab environment. Do not expose it to public networks.
+The target machine contains intentionally vulnerable services and configurations. It must only be deployed in an isolated virtual lab environment controlled by the user.
 
-Public repository content is intended for documentation and learning. Credentials, private keys, real flags and sensitive challenge payloads are excluded.
+**Do not expose the target machine to the public internet or untrusted networks.**
 
-The CTF machine and its documentation are under development and preparation for publication.
-
-- Project environment: Developed
-- Documentation: Prepared
-- Screenshot collection: In progress
-- End-to-end validation: Pending final verification
-
-The project will be considered competition-ready after the complete challenge path has been tested successfully on a clean virtual machine.
+Public repository content is intended for documentation and learning. Private credentials, real flags and sensitive challenge payloads should not be published.
 
 ---
 
 **Project:** HUDSON TECHNOLOGIES – BLACKOUT  
-**Category:** Cybersecurity | Linux | CTF | Penetration Testing
+**Category:** Cybersecurity | Linux | CTF | Penetration Testing  
+**Difficulty:** Hard
