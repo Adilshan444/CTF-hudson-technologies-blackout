@@ -1,0 +1,6 @@
+RewriteEngine On
+
+RewriteRule ^incident/?$ index.php [L,QSA]
+RewriteRule ^archive/?$ index.php [L,QSA]
+RewriteRule ^evidence/?$ index.php [L,QSA]
+RewriteRule ^internal/dispatch/?$ index.php [L,QSA]
