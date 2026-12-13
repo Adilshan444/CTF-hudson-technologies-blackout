@@ -63,6 +63,29 @@ Root Access
 ```
 
 Each stage contains clues that guide participants towards the next stage of the investigation.
+## Technologies & Tools
+
+| Technology | Purpose |
+|---|---|
+| Ubuntu 14.10 | Target operating system |
+| Kali Linux | Attacker environment |
+| Oracle VirtualBox | Virtual lab environment |
+| Nmap | Network and service enumeration |
+| FTP | Anonymous access investigation |
+| Apache | Web server |
+| PHP | Web application |
+| Audacity | Audio evidence analysis |
+| Linux utilities | Digital investigation and system analysis |
+
+### Technical Areas
+
+- Network reconnaissance
+- Linux administration
+- Web application security
+- Digital forensics
+- Reverse shell analysis
+- SSH access
+- Linux privilege escalation
 ## Storyline
 
 In October 2015, Hudson Technologies experienced a major security incident. Several internal systems became unavailable, company records went missing, and system administrator Daniel Morgan disappeared.
