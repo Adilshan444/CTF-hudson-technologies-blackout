@@ -1,4 +1,7 @@
 # HUDSON TECHNOLOGIES – BLACKOUT
+<p align="center">
+  <img src="screenshots/project-banner.png" alt="HUDSON TECHNOLOGIES - BLACKOUT CTF Banner" width="100%">
+</p>
 
 ### Story-Driven Linux Vulnerable Machine | Capture The Flag (CTF)
 
