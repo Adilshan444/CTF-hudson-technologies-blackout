@@ -27,6 +27,42 @@ The challenge takes participants through multiple stages of a penetration testin
 - SSH access investigation
 - Linux privilege escalation
 
+## Challenge Architecture
+
+The challenge follows a staged investigation path:
+
+```text
+Network Enumeration
+        |
+        v
+FTP Anonymous Access
+        |
+        v
+Website Investigation
+        |
+        v
+Archive Analysis
+        |
+        v
+Digital Evidence Analysis
+        |
+        v
+Internal Dispatch
+        |
+        v
+Initial Access (www-data)
+        |
+        v
+SSH Access (blackout)
+        |
+        v
+Linux Privilege Escalation
+        |
+        v
+Root Access
+```
+
+Each stage contains clues that guide participants towards the next stage of the investigation.
 ## Storyline
 
 In October 2015, Hudson Technologies experienced a major security incident. Several internal systems became unavailable, company records went missing, and system administrator Daniel Morgan disappeared.
