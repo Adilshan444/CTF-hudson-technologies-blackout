@@ -2,15 +2,30 @@
 
 ### Story-Based Linux Vulnerable Machine | Capture The Flag (CTF) Project
 
-## About the Project
+## Project Overview
 
-**HUDSON TECHNOLOGIES – BLACKOUT** is a custom story-based Linux vulnerable machine designed for Capture The Flag (CTF) competitions and cybersecurity learning.
+**HUDSON TECHNOLOGIES – BLACKOUT** is a story-driven Linux Capture The Flag (CTF) machine designed to simulate a fictional corporate security incident.
 
-The project is built around a fictional corporate security incident involving missing company records and the disappearance of a system administrator.
+The challenge takes participants through multiple stages of a penetration testing investigation, starting with network enumeration and progressing through service discovery, web application investigation, digital evidence analysis, initial access and Linux privilege escalation.
 
-Participants investigate an abandoned corporate server through a sequence of connected challenges, beginning with anonymous FTP access and progressing through web application investigation, digital forensics, initial access, SSH authentication and Linux privilege escalation.
+### Project Details
 
-The objective is to complete the investigation and obtain the final root flag.
+- **Project Type:** Custom Linux CTF Machine
+- **Difficulty:** Hard
+- **Target OS:** Ubuntu 14.10 (32-bit)
+- **Attacker OS:** Kali Linux
+- **Virtualization:** Oracle VirtualBox
+- **Primary Focus:** Linux Penetration Testing
+
+### Learning Objectives
+
+- Network and service enumeration
+- FTP anonymous access investigation
+- Web application analysis
+- Digital forensics and steganography
+- Initial access and shell handling
+- SSH access investigation
+- Linux privilege escalation
 
 ## Storyline
 
