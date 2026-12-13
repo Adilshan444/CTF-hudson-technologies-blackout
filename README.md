@@ -242,6 +242,17 @@ See the [screenshots directory](screenshots/) for visual documentation.
 | Final challenge validation | Pending |
 
 The machine will be considered competition-ready after the complete challenge path has been successfully tested from a clean virtual machine snapshot.
+## Download the CTF Machine
+
+**Virtual Machine:** HUDSON TECHNOLOGIES – BLACKOUT
+
+**Format:** OVA  
+**File size:** Approximately 1.4 GB  
+**Platform:** Oracle VirtualBox
+
+[Download HUDSON TECHNOLOGIES – BLACKOUT (OVA)](https://github.com/Adilshan444/CTF-hudson-technologies-blackout/releases/download/v1.0/BLACKOUT.ova)
+
+**Warning:** This machine is intentionally vulnerable. Use only in an isolated lab environment.
 
 ## Disclaimer
 
