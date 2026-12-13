@@ -163,6 +163,28 @@ The challenge follows a multi-stage investigation:
 | `evidence/` | Digital evidence descriptions |
 | `setup/` | Virtual machine setup and configuration |
 
+## Installation & Setup
+
+### Requirements
+
+- Oracle VirtualBox
+- HUDSON TECHNOLOGIES – BLACKOUT virtual machine
+- Kali Linux or another penetration testing environment
+
+### Lab Setup
+
+1. Install Oracle VirtualBox.
+2. Import or configure the Ubuntu 14.10 target virtual machine.
+3. Configure the target and attacker machines on an isolated virtual network.
+4. Start the target machine.
+5. Identify the target IP address from the attacker environment.
+6. Begin the CTF investigation.
+
+### Important Safety Notice
+
+This machine is intentionally vulnerable and is designed for educational use in an isolated virtual lab.
+
+**Do not expose the target machine to the public internet or an untrusted network.**
 ## Screenshots
 
 The repository includes screenshots documenting the development and investigation stages of HUDSON TECHNOLOGIES – BLACKOUT.
