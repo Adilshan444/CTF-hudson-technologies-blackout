@@ -1,0 +1,28 @@
+HUDSON TECHNOLOGIES
+INCIDENT REPORT
+
+Incident Date: 17 October 2015
+Classification: Internal
+Status: Under Investigation
+
+INCIDENT SUMMARY
+
+An unexpected security incident affected several internal systems at Hudson Technologies.
+
+Following the incident, multiple company records became unavailable and normal operations were interrupted.
+
+PERSONS MENTIONED
+
+Daniel Morgan – System Administrator
+Status: Unreachable following the incident.
+
+Sarah Mitchell – Employee
+Status: Mentioned in internal investigation records. Further details remain unclear.
+
+INVESTIGATION STATUS
+
+The internal investigation is ongoing.
+
+Several records remain unavailable, and the exact sequence of events has not yet been established.
+
+END OF REPORT
