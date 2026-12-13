@@ -91,7 +91,23 @@ The challenge follows a multi-stage investigation:
 
 ## Screenshots
 
-Screenshots documenting the different stages of the challenge will be added to the `screenshots/` directory.
+The repository includes screenshots documenting the development and investigation stages of HUDSON TECHNOLOGIES – BLACKOUT.
+
+Screenshots are organised into the following categories:
+
+| Folder | Description |
+|---|---|
+| `01-network-enumeration` | Network scanning and service discovery |
+| `02-ftp` | Anonymous FTP investigation |
+| `03-website` | Corporate website investigation |
+| `04-archive` | Encoded clue investigation |
+| `05-digital-evidence` | Image and audio forensics |
+| `06-internal-dispatch` | Internal dispatch investigation |
+| `07-reverse-shell` | Initial shell access |
+| `08-ssh` | SSH user access |
+| `09-privilege-escalation` | Linux privilege escalation |
+
+See the [screenshots directory](screenshots/) for the available visual documentation.
 
 ## Learning Outcomes
 
@@ -115,9 +131,14 @@ The target machine contains intentionally vulnerable services and should only be
 
 Public repository content is intended for documentation and learning. Credentials, private keys, real flags and sensitive challenge payloads are excluded.
 
-## Project Status
+The CTF machine and its documentation are under development and preparation for publication.
 
-The custom lab has been developed, with documentation, screenshots and validation being organized for publication.
+- Project environment: Developed
+- Documentation: Prepared
+- Screenshot collection: In progress
+- End-to-end validation: Pending final verification
+
+The project will be considered competition-ready after the complete challenge path has been tested successfully on a clean virtual machine.
 
 ---
 
